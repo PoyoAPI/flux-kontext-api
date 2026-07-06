@@ -9,7 +9,7 @@ Focused server-side examples for building in-context image generation and editin
 
 Flux Kontext is useful for scene-preserving edits, product image changes, prompt-driven visual revisions, and image workflows where the input context should remain coherent.
 
-[Model Page](https://poyo.ai/models/flux-kontext) | [Docs](https://docs.poyo.ai/api-manual/image-series/flux-kontext) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/flux-kontext) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/image-series/flux-kontext) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
